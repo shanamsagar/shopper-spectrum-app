@@ -37,7 +37,7 @@ Running the notebook will:
   - `cluster_labels.json`
   - `product_recommendations.pkl`
 
-### 4. Launch the Streamlit Web App
+### 4. Launch the netlify Web App
 Once the model artifacts are generated in the same directory:
 ```bash
 streamlit run app.py
